@@ -54,7 +54,7 @@ pi-eden-ai/
 
 ```bash
 # Clone the repo
-git clone https://github.com/PoloNord/pi-eden-ai.git
+git clone https://github.com/MBottaz/pi-eden-ai.git
 cd pi-eden-ai
 
 # Copy the extension into pi's global extensions directory
@@ -65,14 +65,14 @@ cp src/index.ts ~/.pi/agent/extensions/eden-ai/index.ts
 ### Option 2: Symlink (auto-updates on pull)
 
 ```bash
-git clone https://github.com/PoloNord/pi-eden-ai.git
+git clone https://github.com/MBottaz/pi-eden-ai
 ln -s "$(pwd)/pi-eden-ai/src/index.ts" ~/.pi/agent/extensions/eden-ai/index.ts
 ```
 
 ### Option 3: Direct (from anywhere with `-e`)
 
 ```bash
-git clone https://github.com/PoloNord/pi-eden-ai.git
+git clone https://github.com/MBottaz/pi-eden-ai
 pi -e ./pi-eden-ai/src/index.ts
 ```
 
@@ -216,7 +216,7 @@ the extension falls back to a curated list of 7 popular models:
 
 ```bash
 # Clone
-git clone https://github.com/PoloNord/pi-eden-ai.git
+git clone https://github.com/MBottaz/pi-eden-ai
 cd pi-eden-ai
 
 # Test with pi directly
@@ -237,7 +237,7 @@ inside pi to pick up changes.
 
 1. Bump the version tag (optional)
 2. Push to GitHub
-3. Users can install via `pi install git:github.com/PoloNord/pi-eden-ai` (future pi feature)
+3. Users can install via `pi install git:github.com/MBottaz/pi-eden-ai` (future pi feature)
 
 ---
 
